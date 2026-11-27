@@ -1,0 +1,9 @@
+# host tools and tests (Python 3.10 or newer)
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+pytest>=8.0
+hypothesis>=6.100
+gcovr>=7.0
+# optional, only for python -m crane.host on a real serial port
+# pyserial>=3.5

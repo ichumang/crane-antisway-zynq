@@ -1,0 +1,119 @@
+{
+ "commit": "4c2ad3fe4d76",
+ "requirements": {
+  "SWR-01": {
+   "C": 6,
+   "VHDL": 6,
+   "Python": 0
+  },
+  "SWR-02": {
+   "C": 0,
+   "VHDL": 13,
+   "Python": 0
+  },
+  "SWR-03": {
+   "C": 4,
+   "VHDL": 9,
+   "Python": 0
+  },
+  "SWR-04": {
+   "C": 10,
+   "VHDL": 9,
+   "Python": 1
+  },
+  "SWR-05": {
+   "C": 7,
+   "VHDL": 14,
+   "Python": 1
+  },
+  "SWR-06": {
+   "C": 10,
+   "VHDL": 0,
+   "Python": 4
+  },
+  "SWR-07": {
+   "C": 10,
+   "VHDL": 0,
+   "Python": 3
+  },
+  "SWR-08": {
+   "C": 19,
+   "VHDL": 0,
+   "Python": 6
+  },
+  "SWR-09": {
+   "C": 5,
+   "VHDL": 0,
+   "Python": 10
+  },
+  "SWR-10": {
+   "C": 0,
+   "VHDL": 0,
+   "Python": 1
+  },
+  "SWR-11": {
+   "C": 0,
+   "VHDL": 0,
+   "Python": 20
+  },
+  "SWR-12": {
+   "C": 21,
+   "VHDL": 0,
+   "Python": 2
+  },
+  "SWR-13": {
+   "C": 18,
+   "VHDL": 0,
+   "Python": 9
+  },
+  "SWR-14": {
+   "C": 8,
+   "VHDL": 0,
+   "Python": 1
+  },
+  "SWR-15": {
+   "C": 16,
+   "VHDL": 0,
+   "Python": 19
+  },
+  "SWR-16": {
+   "C": 4,
+   "VHDL": 0,
+   "Python": 1
+  },
+  "SWR-17": {
+   "C": 3,
+   "VHDL": 0,
+   "Python": 2
+  },
+  "SWR-18": {
+   "C": 2,
+   "VHDL": 0,
+   "Python": 1
+  },
+  "SWR-19": {
+   "C": 7,
+   "VHDL": 2,
+   "Python": 0
+  }
+ },
+ "summary": {
+  "C": [
+   150,
+   0
+  ],
+  "VHDL": [
+   53,
+   0
+  ],
+  "Python": [
+   73,
+   0,
+   0
+  ],
+  "coverage": [
+   97.8,
+   86.5
+  ]
+ }
+}

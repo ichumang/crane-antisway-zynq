@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.gcda
+*.gcno
+*.o
+*.so
+*.cf
+*.vcd
+*.ghw
