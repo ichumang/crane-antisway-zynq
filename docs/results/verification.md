@@ -13,7 +13,7 @@ Regenerate with `make all`. CI keeps the logs of every run as a build artifact.
 | Coverage of the firmware sources here | C unit tests + host tests, gcovr | lines 91.4 %, branches 71.3 % |
 | Static analysis | cppcheck warning, style, performance, portability | clean (the build fails otherwise) |
 
-## Private core repository (commit `4c2ad3fe4d76`)
+## Private core repository (commit `fac659cef30d`)
 
 Published summary of its `make all`; the sources are not in this repository.
 

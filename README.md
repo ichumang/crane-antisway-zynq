@@ -1,5 +1,7 @@
 # crane-antisway-zynq
 
+[![ci](https://github.com/ichumang/crane-antisway-zynq/actions/workflows/ci.yml/badge.svg)](https://github.com/ichumang/crane-antisway-zynq/actions/workflows/ci.yml)
+
 Anti-sway positioning for one trolley axis of an overhead crane on a Xilinx
 Zynq-7000: an FPGA I/O peripheral, fixed-point C firmware and host tools,
 with the requirements, safety and verification records that go with them.
@@ -38,7 +40,7 @@ Runs in this repository (`make all`):
 | Coverage of the public firmware sources | 91.4 % lines, 71.3 % branches |
 | Condition monitoring: 1 N local drag on the rail found by the learned baseline / the isolation forest | 97 % / 30 % of runs |
 
-From the private core repository, commit `4c2ad3fe4d76` (published results):
+From the private core repository, commit `fac659cef30d` (published results):
 
 | Check | Result |
 |---|---|
